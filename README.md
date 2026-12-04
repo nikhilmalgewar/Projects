@@ -17,13 +17,15 @@ This repository showcases implementations, experiments, and applications across 
 - **RAG with Langchain & Streamlit**
 - – This repo is a small Streamlit application for resume screening. A user enters job requirements, uploads a PDF, DOCX, or TXT resume, and the app uses Google Gemini plus LangChain to assess how well the resume matches the role. Generated analysis is stored in a local Chroma vector store (chroma_store) for later retrieval.
 
+- ** Smart Factory Maintenance Assistant**
+-- A Streamlit application for searching maintenance manuals and safety documents, and querying maintenance-log and inventory files. Groq provides chat completions; Google Gemini provides document embeddings; Chroma stores the resulting vectors locally. Hybrid RAG & Tabular Query Engine, Multi-Model AI Orchestration, Security & Hallucination Guardrails, 
 ---
 
 ## 🛠️ Tech Stack
 - **Languages:** Python  
-- **Frameworks & Libraries:** Langchain, Google GenAI, Chroma, Streamlit  
+- **Frameworks & Libraries:** Langchain, Google GenAI, Chroma, Streamlit, Groq API, Gemini embeddings  
 - **Tools:** VS Code
-- **Deployment:** Streamlit
+- **Deployment:** Streamlit, Hugging Face Spaces
 
 ---
 
