@@ -1,0 +1,17 @@
+================================================================================
+STANDARD OPERATING PROCEDURE: LOCKOUT/TAGOUT (LOTO) MANDATES
+================================================================================
+DOCUMENT ID: SOP-SAFE-LOTO-001
+EFFECTIVE DATE: JANUARY 2026
+
+1. CRITICAL POLICY FOR ALL 480V/3-PHASE HARDWARE (INC. FANUC ROBOTIC ARMS):
+No technician shall place any part of their body within the operational envelope of a 3-phase automated machinery system without executing a mandatory Zero Energy State verification. 
+
+2. REQUIRED STEPS:
+- STEP A: Notify the line supervisor before shutting down production.
+- STEP B: Isolate the main breaker switch on Power Panel 3A (labeled 'ROBOT LINE 3 MAIN').
+- STEP C: Affix the technician's personal red pad-lock and danger tag to the isolation switch.
+- STEP D: Verify isolation by attempting to restart the unit via the local HMI panel. Ensure zero movement.
+- STEP E: Prior to touching the axis assembly, high-voltage gloves (Class 00 rated up to 500V) must be worn until physical components are verified cold.
+
+Failure to comply with SOP-SAFE-LOTO-001 will result in immediate disciplinary review.

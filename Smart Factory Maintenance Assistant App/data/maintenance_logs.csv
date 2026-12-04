@@ -1,0 +1,6 @@
+Log_ID,Timestamp,Machine_ID,Line_ID,Reported_Issue,Error_Code,Technician_Assigned,Status,Resolution_Notes
+L-9402,12-10-2026 08:30,FANUC-RX200-01,Line 3,Jerkiness during vertical movement,E-102,J. Doe,Resolved,Re-aligned Axis 3 index marker. Old O-ring was worn out.
+L-9419,14-10-2026 14:15,CNC-MILL-05,Line 1,Spindle overheating,E-501,M. Smith,Resolved,Flushed coolant lines and refilled fluid reservoir.
+L-9450,18-10-2026 22:10,FANUC-RX200-01,Line 3,Sudden halt during cycle,E-102,T. Stark,In_Progress,Brake engaged. Awaiting shift change for calibration tool availability.
+L-9461,19-10-2026 11:05,FANUC-RX200-02,Line 4,Grip release failure,E-205,J. Doe,Resolved,Replaced ruptured pneumatic supply line hose.
+L-9488,20-10-2026 06:45,FANUC-RX200-01,Line 3,Position deviation fault,E-102,A. Patel,Open,Operator reported alarm E-102 triggered twice during startup sequence.
